@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smash Yard — Build, Drop &amp; Wreck | Physics Sandbox</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>🏗️ Smash Yard</h1>
+    <p class="tagline">Build it up. Knock it down. A physics sandbox.</p>
+  </div>
+  <div class="hud">
+    <div class="stat"><span class="label">Score</span><span class="value" id="score">0</span></div>
+    <div class="stat"><span class="label">Targets</span><span class="value" id="targets">0/3</span></div>
+    <div class="stat"><span class="label">Best height</span><span class="value" id="height">0cm</span></div>
+    <div class="stat"><span class="label">Parts</span><span class="value" id="parts-count">0</span></div>
+    <div class="stat"><span class="label">Mode</span><span class="mode build" id="mode-label">BUILD</span></div>
+  </div>
+</header>
+
+<main class="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="ticker" id="ticker">Pick a part, click the yard to build — then press Play!</div>
+</main>
+
+<section class="controls">
+  <div class="toolbar" id="toolbar"></div>
+  <div class="actions">
+    <button id="play-btn" class="primary">▶ Play physics</button>
+    <button id="wreck-btn">💥 Wrecking ball</button>
+    <button id="demo-btn">🏗️ Demo yard</button>
+    <button id="clear-btn">🧹 Clear</button>
+    <button id="reset-btn">↺ Reset</button>
+    <button id="sound-btn">🔊 Sound on</button>
+  </div>
+  <p class="help" id="hint">Sturdy wooden block — the bones of any tower</p>
+  <p class="help keys">
+    <b>Goal:</b> knock all 3 golden stars off their perch (+100 each) and build a tower
+    up to the <span id="star-line">☆ Reach the star line</span>.
+    <b>Controls:</b> click to place · drag parts in Play to fling them · <kbd>R</kbd>/<kbd>Q</kbd> rotate ·
+    right-click or <kbd>Del</kbd> deletes · <kbd>Space</kbd> play/build · <kbd>1</kbd>–<kbd>8</kbd> pick a part ·
+    <kbd>C</kbd> clear · <kbd>D</kbd> demo yard.
+  </p>
+</section>
+
+<footer class="foot">
+  Smash Yard — an original physics sandbox. Every part, sound and pixel drawn by its own code.
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
